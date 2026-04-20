@@ -1,0 +1,4 @@
+com\example\taskmanagerbackend\config\FirebaseConfig.class
+com\example\taskmanagerbackend\task\TaskDto.class
+com\example\taskmanagerbackend\task\CreateTaskRequest.class
+com\example\taskmanagerbackend\TaskManagerBackendApplication.class
